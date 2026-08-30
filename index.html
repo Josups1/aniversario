@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light+Two&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="controller.js" defer></script>
+</head>
+
+<body>
+    <h1 class="main-title">Feliz aniversario mi amorcitoooooooooo</h1>
+
+    <!-- Mute Button -->
+    <button id="mute-btn" class="mute-btn">
+        <svg id="speaker-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M11 5L6 9H2V15H6L11 19V5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            <path id="sound-waves"
+                d="M15.54 8.46C16.4774 9.39764 17.004 10.6692 17.004 11.995C17.004 13.3208 16.4774 14.5924 15.54 15.53M19.07 4.93C20.9447 6.80527 21.9979 9.34835 21.9979 12C21.9979 14.6516 20.9447 17.1947 19.07 19.07"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+    </button>
+
+    <audio id="bg-music" class="bg-music" loop autoplay>
+        <!-- Replace this src with your actual background music file -->
+        <source src="musica\Frances Limon.webm" type="audio/webm">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div class="timeline-container">
+        <!-- Stickers scattered across the background -->
+        <img src="fotos\ac4483b63b04c1edede6af44434d316a.jpg" class="sticker sticker-1" alt="Sticker 1">
+        <img src="fotos\images.png" class="sticker sticker-2" alt="Sticker 2">
+        <img src="fotos\images (1).jpeg" class="sticker sticker-3" alt="Sticker 3">
+        <img src="fotos\images.jpeg" class="sticker sticker-4" alt="Sticker 4">
+        <img src="fotos\ca5780eceafa54750b2784791d0979a7.png" class="sticker sticker-5" alt="Sticker 5">
+
+        <div class="timeline">
+            <!-- Module 1 -->
+            <div class="module color-1">
+                <div class="module-title">Primer mesesito</div>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="fotos\mes1.jpeg" alt="Memory 1">
+                    </div>
+                    <div class="flip-card-back">
+                        <p>
+                            Nuestro primer mes de novios, me senti emocionado al ver tus ojitos
+                            cafecitos hermosos que jamas me cansaria de verlos al recordar nuestra tarde en
+                            videollamadita fue joyisisisima amorcito, tiamo.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 2 -->
+            <div class="module color-2">
+                <div class="module-title">Segundo mesesito</div>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="fotos\mes2.png" alt="Memory 2">
+                    </div>
+                    <div class="flip-card-back">
+                        <p>
+                            Escucharte hablar de los lirios del 30 de agosto me gustaba un monton mi amorcito
+                            no sabes como me encanta y ver las fotitos de lo que serian mis cartitas que me las diste en
+                            diciembre me gustan
+                            mucho vernos a los dos pintados con acrilex o acuareles, tiamo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 3 -->
+            <div class="module color-3">
+                <div class="module-title">Tercer mesesito</div>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <video src="videos\mes3.mp4" autoplay loop muted playsinline></video>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>No sabes lo feliz que me puse ese dia y hasta hoy reproducir el video tuyo amorcito ver tu
+                            sonrisa hermosa, tus ojitos lindos
+                            apreciar tu hermosa carita es el hobbie que mas me encanta, y el dedito del final es lo mas
+                            joya que hay, tiamo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 4 -->
+            <div class="module color-4">
+                <div class="module-title">Cuarto mesesito</div>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="fotos\mes4.jpeg" alt="Memory 4">
+                    </div>
+                    <div class="flip-card-back">
+                        <p>Nuestro primer mes juntos amorcito, verte bajar del bus desperto un sin fin de emociones
+                            dentro de mi
+                            pero la que mas puedo destacar es que al verte mi alma se sintio calida y comoda al
+                            sentirte,
+                            y verte en año nuevo de blanco esa imagen nunca sale de mi cabeza, tiamo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 5 -->
+            <div class="module color-1">
+                <div class="module-title">Quinto mesesito</div>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="fotos\mes5.jpeg" alt="Memory 5">
+                    </div>
+                    <div class="flip-card-back">
+                        <p>
+                            Primera vez metiendo un pique macho al cine, cada dia contigo este mes me encanto porque nos
+                            hicimos mas cercanos,
+                            saber que estaremos siempre juntos en las buenas y en las malas este mes lo reforzo mucho y
+                            no sabes que
+                            bien se sintio tenerte a mi lado, tiamo.
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 6 -->
+            <div class="module color-2">
+                <div class="module-title">Sexto mesesito</div>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="fotos\mes6.jpeg" alt="Memory 6">
+                    </div>
+                    <div class="flip-card-back">
+                        <p>
+                            Cuando chisimos juntotes por primera vez, este mes es el mas joya pq celebramos carnaval y
+                            cortamos ramas con tus hermanitos no sabes lo mucho que me diverti este mes contigo
+                            amorcito, tiamo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 7 -->
+            <div class="module color-3">
+                <div class="module-title">Septimo mesesito</div>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="fotos\mes7.jpeg" alt="Memory 7">
+                    </div>
+                    <div class="flip-card-back">
+                        <p>
+                            Nuestras primeras 24 horas :0 que me encantantaron, hacer filita en el banco bien
+                            abrazaditos, caminar y llegar cansados a chisir y un poquito mas fue muy joya ese dia me
+                            encantó estar contigo, tiamo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 8 -->
+            <div class="module color-4">
+                <div class="module-title">Octavo mesesito</div>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="fotos\mes8.jpeg" alt="Memory 8">
+                    </div>
+                    <div class="flip-card-back">
+                        <p>
+                            Cuando me mostraste fotitos de chiquitita me imagine a nuestras wawitas y a nosotros tomando
+                            una sopita verde en una mesita con nuestras wawas, con ojitos cafes brillantes como los
+                            tuyos con bailecitos como los tuyos mientras toman la cuchara con sus manitas, tiamo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 9 -->
+            <div class="module color-1">
+                <div class="module-title">Noveno mesesito</div>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="fotos\mes9.jpeg" alt="Memory 9">
+                    </div>
+                    <div class="flip-card-back">
+                        <p>
+                            Aqui te veias bien tierna guapa hermosa mi amorcito, no sabes cuanto me crecio la sonrisa la
+                            primera vez que lo vi amorcito tu carita hermos me recontra encanta amor me encantaaaaa,
+                            tiamo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 10 -->
+            <div class="module color-2">
+                <div class="module-title">Decimo mesesito</div>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <video src="videos\mes10.mp4" autoplay loop muted playsinline></video>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>
+                            Ese video que me mandaste al
+                            igual que todos los que me mandas son muy
+                            joyas amorcito, pero este video me gusto
+                            tanto que me lo aprendi de memoria me encantas, tiamo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 11 -->
+            <div class="module color-3">
+                <div class="module-title">Onceavo mesesito</div>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <video src="videos\mes11.mp4" autoplay loop muted playsinline></video>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>
+                            El mes que pasamos juntotes estara en
+                            mi memoria aun despues de la muerte y en
+                            mis cenizas llevara cada recuerdo que creamos juntos, tiamo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 12 -->
+            <div class="module color-4">
+                <div class="module-title">Duodecimo mesesito</div>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="fotos\mes12.jpeg" alt="Memory 12">
+                    </div>
+                    <div class="flip-card-back">
+                        <p>
+                            Hace unos 27 dias que volvimos a la distancia amorcito,
+                            sin embargo tu siempre me acompañas en cada momento de mi dia y eso me encanta no sabes
+                            cuanto, sentirte alado mio sentir tu amor, que estes en mi vida es lo mejor de mi vida,
+                            tiamo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Button at the end of the timeline -->
+        <div class="end-button-container">
+            <button id="open-letter-btn" class="open-letter-btn">Hola guapa, abre la cartita</button>
+        </div>
+    </div>
+
+    <!-- Letter Modal -->
+    <div id="letter-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" id="close-letter-btn">&times;</span>
+            <h2 class="letter-title">Amores de vida</h2>
+            <div class="letter-from-to">
+                <p><b>De: </b>Tu futuro esposo, felizmente tu novio, tu fan numero uno, tu admirador</p>
+                <p><b>Para: </b>Mi futura esposa, mi hermosa novia, mi amor de vida, mi todo, mi corazon de melon, mi
+                    ojitos de achachairu </p>
+            </div>
+            <p class="letter-body">
+                Hola mi amorcito, quiero que sepas que cada recuerdo que hemos creado juntos lo tengo en mi mente
+                guardado en lo mas especial y seguro de mi memoria, cada una de
+                mis neuronas baila al recordarte o recordarnos, amo tu forma de ser y actuar, no sabes como me tiene de
+                loquito tu forma de expresarte, tu carita todo de ti.
+                Al mismo tiempo que fuimos creando hermosas memorias, creamos un lazo tremendamente fuerte, en el que
+                descubrimos que sin mportar sean buenos o no
+                tan buenos momentos estaremos juntos, porque eres mi eleccion de cada dia mi alegria de cada dia, nunca
+                dudes que te amo, porque daria mi vida por ti mi alma mi tiempo todo de mi con tal de ver
+                una sonrisa tuya, te amo siempre amor, mis sentimientos hacia ti son constantes en la linea del tiempo
+                siempre fuerte y engolosinantes, a distancia o no siempre estas junto a mi dandome besos y apoyandome,
+                hoy mi novia y pouesposa, quiero verte en el futuro como mi esposa mi lirio que nunca se marchitara, mi
+                corazon de melon. Me encanta poder vivir a tu lado.
+            </p>
+            <p class="letter-love">Te amo hasta la eternidad y mucho mas.</p>
+
+            <div class="vals-container">
+                <button id="play-vals-btn" class="play-vals-btn">▶ Vals para nuestra boda</button>
+                <audio id="vals-music">
+                    <source src="musica\Pequeño Vals Vienes.webm" type="audio/webm">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
